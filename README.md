@@ -1,7 +1,7 @@
 ### Hi 👋, I'm Hengzhao Hong.
 
 - 👯 I'm PhD in Statistics.
-<!-- - 🔭 I’m currently working as a quantitive researcher in high-frequency trading.-->
+- 🔭 I’m currently working as a quantitive researcher in high-frequency trading.
 - 😄 Programming: Python, R, C++, Rust, TypeScript.
 
 <!-- [Blog](https://www.hengzhaohong.cn) -->
